@@ -149,7 +149,19 @@ Bands are `0, 5, 10, 15, 20, 25, 30`. Percent fields are 0–100. Scoring, putts
       "setup": ["…"],
       "success": "7/10 balls start through the gate",
       "difficulty": 2,
-      "reps": "10 balls x 2 sets"
+      "reps": "10 balls x 2 sets",
+      "why": "",
+      "keyFeels": [],
+      "commonMistakes": [],
+      "easier": "",
+      "harder": "",
+      "demoSearch": "",
+      "confirmation": ["Ball passes cleanly through the gate without touching the sticks"],
+      "animation": {
+        "scene": "startLine",
+        "caption": "Coach prose describing the correct and incorrect versions.",
+        "params": { "variant": "gate", "view": "downTheLine" }
+      }
     }
   ]
 }
@@ -159,6 +171,16 @@ Bands are `0, 5, 10, 15, 20, 25, 30`. Percent fields are 0–100. Scoring, putts
 - `target`: a stat key (`scoringAvg`, `fairwaysPct`, `girPct`, `puttsPerRound`, `puttsPerGIR`, `threePuttRate`, `upAndDownPct`, `sandSavePct`, `penaltiesPerRound`) or `fault:<name>`
 - `difficulty`: 1–3
 - Optional `id`: if omitted, the app slugifies `name`
+- Optional coaching fields, hidden in the UI when empty:
+  - `why`: string, shown as **Why it works**
+  - `keyFeels`: `[string]`, shown as **What it should feel like**
+  - `commonMistakes`: `[string]`, shown as **Common mistakes**
+  - `easier`: string, shown as **Make it easier**
+  - `harder`: string, shown as **Make it harder**
+  - `demoSearch`: YouTube search phrase. The detail screen shows **Watch a demo**, which opens `https://www.youtube.com/results?search_query=<encoded>`
+  - `confirmation`: `[string]` of 3–4 observable success signs, shown as **How to know you're doing it right**
+  - `animation`: structured scene spec with `scene` (`lowPoint`, `startLine`, `puttLag`, `landingSpot`, `bunkerEntry`, `tempo`, `swingPath`, `alignment`), optional `params` such as `variant` and `view`, and `caption` (the coach's prose, shown under the diagram). Each of the 20 seed drills has its own scene variant so the Canvas animation matches that drill's correct and common-mistake versions.
+- **Start this drill** logs makes/attempts from the detail screen, creates a practice session, and updates success rate and difficulty promotion
 
 ## Unofficial handicap
 

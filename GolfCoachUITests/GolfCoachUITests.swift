@@ -28,4 +28,18 @@ final class GolfCoachUITests: XCTestCase {
         XCTAssertTrue(app.navigationBars["New Course"].waitForExistence(timeout: 5))
         XCTAssertTrue(app.textFields["course.name"].exists)
     }
+
+    func testCanLogDrillFromDetailScreen() throws {
+        let app = XCUIApplication()
+        app.launch()
+
+        app.tabBars.buttons["Drills"].tap()
+        XCTAssertTrue(app.navigationBars["Drills"].waitForExistence(timeout: 5))
+        app.staticTexts["Gate Start-Line Drill"].tap()
+        XCTAssertTrue(app.buttons["drill.start"].waitForExistence(timeout: 5))
+        app.buttons["drill.start"].tap()
+        XCTAssertTrue(app.buttons["drill.log.save"].waitForExistence(timeout: 5))
+        app.buttons["drill.log.save"].tap()
+        XCTAssertTrue(app.buttons["drill.start"].waitForExistence(timeout: 5))
+    }
 }

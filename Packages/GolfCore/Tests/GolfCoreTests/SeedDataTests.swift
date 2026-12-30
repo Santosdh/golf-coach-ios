@@ -36,5 +36,10 @@ final class SeedDataTests: XCTestCase {
         let around = SuccessMetric.parse("Hole all 6 in a row")
         XCTAssertEqual(around.requiredMakes, 6)
         XCTAssertEqual(around.requiredAttempts, 6)
+        XCTAssertTrue(around.isParseable)
+
+        let spaced = SuccessMetric.parse("7 / 10 balls start through the gate")
+        XCTAssertEqual(spaced.requiredMakes, 7)
+        XCTAssertEqual(spaced.requiredAttempts, 10)
     }
 }

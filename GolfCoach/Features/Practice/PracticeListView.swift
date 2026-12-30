@@ -100,8 +100,10 @@ private struct PracticeRow: View {
                 Text(session.focus.displayName)
                     .font(.headline)
                 Spacer()
-                Text("\(session.durationMinutes) min")
-                    .foregroundStyle(.secondary)
+                if let duration = session.durationMinutes {
+                    Text("\(duration) min")
+                        .foregroundStyle(.secondary)
+                }
             }
             Text("\(Formatters.roundDate.string(from: session.date)) · \(session.location.displayName)")
                 .font(.subheadline)

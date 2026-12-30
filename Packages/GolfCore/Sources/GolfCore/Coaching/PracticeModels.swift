@@ -37,7 +37,7 @@ public enum PracticeFocus: String, Codable, CaseIterable, Sendable, Hashable {
 public struct PracticeSession: Identifiable, Codable, Hashable, Sendable {
     public var id: UUID
     public var date: Date
-    public var durationMinutes: Int
+    public var durationMinutes: Int?
     public var location: PracticeLocation
     public var focus: PracticeFocus
     public var drillID: String?
@@ -48,7 +48,7 @@ public struct PracticeSession: Identifiable, Codable, Hashable, Sendable {
     public init(
         id: UUID = UUID(),
         date: Date = Date(),
-        durationMinutes: Int,
+        durationMinutes: Int? = nil,
         location: PracticeLocation,
         focus: PracticeFocus,
         drillID: String? = nil,
@@ -120,7 +120,7 @@ public struct PracticeFocusTime: Identifiable, Equatable, Sendable {
 public enum PracticeStats {
     public static func timeByFocus(sessions: [PracticeSession]) -> [PracticeFocusTime] {
         PracticeFocus.allCases.compactMap { focus in
-            let minutes = sessions.filter { $0.focus == focus }.reduce(0) { $0 + $1.durationMinutes }
+            let minutes = sessions.filter { $0.focus == focus }.reduce(0) { $0 + ($1.durationMinutes ?? 0) }
             return minutes > 0 ? PracticeFocusTime(focus: focus, minutes: minutes) : nil
         }
     }

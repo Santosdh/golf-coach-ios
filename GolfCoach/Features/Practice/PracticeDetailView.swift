@@ -21,7 +21,9 @@ struct PracticeDetailView: View {
             if let session {
                 List {
                     LabeledContent("Date", value: Formatters.roundDate.string(from: session.date))
-                    LabeledContent("Duration", value: "\(session.durationMinutes) min")
+                    if let duration = session.durationMinutes {
+                        LabeledContent("Duration", value: "\(duration) min")
+                    }
                     LabeledContent("Location", value: session.location.displayName)
                     LabeledContent("Focus", value: session.focus.displayName)
                     if let drillID = session.drillID, let drill = CoachingCatalog.drills.drill(id: drillID) {

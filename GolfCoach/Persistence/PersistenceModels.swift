@@ -136,7 +136,7 @@ final class HoleScoreEntity {
 final class PracticeSessionEntity {
     @Attribute(.unique) var id: UUID
     var date: Date
-    var durationMinutes: Int
+    var durationMinutes: Int?
     var locationRaw: String
     var focusRaw: String
     var drillID: String?
@@ -147,7 +147,7 @@ final class PracticeSessionEntity {
     init(
         id: UUID = UUID(),
         date: Date,
-        durationMinutes: Int,
+        durationMinutes: Int?,
         locationRaw: String,
         focusRaw: String,
         drillID: String?,

@@ -9,6 +9,14 @@ public struct Drill: Identifiable, Codable, Hashable, Sendable {
     public var success: String
     public var difficulty: Int
     public var reps: String
+    public var why: String
+    public var keyFeels: [String]
+    public var commonMistakes: [String]
+    public var easier: String
+    public var harder: String
+    public var demoSearch: String
+    public var confirmation: [String]
+    public var animation: DrillAnimationSpec?
 
     public init(
         id: String? = nil,
@@ -18,7 +26,15 @@ public struct Drill: Identifiable, Codable, Hashable, Sendable {
         setup: [String],
         success: String,
         difficulty: Int,
-        reps: String
+        reps: String,
+        why: String = "",
+        keyFeels: [String] = [],
+        commonMistakes: [String] = [],
+        easier: String = "",
+        harder: String = "",
+        demoSearch: String = "",
+        confirmation: [String] = [],
+        animation: DrillAnimationSpec? = nil
     ) {
         self.id = id ?? Drill.slug(from: name)
         self.name = name
@@ -28,6 +44,14 @@ public struct Drill: Identifiable, Codable, Hashable, Sendable {
         self.success = success
         self.difficulty = difficulty
         self.reps = reps
+        self.why = why
+        self.keyFeels = keyFeels
+        self.commonMistakes = commonMistakes
+        self.easier = easier
+        self.harder = harder
+        self.demoSearch = demoSearch
+        self.confirmation = confirmation
+        self.animation = animation
     }
 
     public var drillTarget: DrillTarget {
@@ -42,6 +66,14 @@ public struct Drill: Identifiable, Codable, Hashable, Sendable {
         SuccessMetric.parse(success)
     }
 
+    public var demoURL: URL? {
+        Drill.youtubeSearchURL(for: demoSearch)
+    }
+
+    public var resolvedAnimation: DrillAnimationSpec {
+        DrillSceneMapper.spec(for: self)
+    }
+
     public static func slug(from name: String) -> String {
         let lowered = name.lowercased()
         let scalars = lowered.unicodeScalars.map { scalar -> Character in
@@ -52,8 +84,18 @@ public struct Drill: Identifiable, Codable, Hashable, Sendable {
             .joined(separator: "-")
     }
 
+    public static func youtubeSearchURL(for phrase: String) -> URL? {
+        let trimmed = phrase.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty else { return nil }
+        var components = URLComponents(string: "https://www.youtube.com/results")
+        components?.queryItems = [URLQueryItem(name: "search_query", value: trimmed)]
+        return components?.url
+    }
+
     enum CodingKeys: String, CodingKey {
         case id, name, category, target, setup, success, difficulty, reps
+        case why, keyFeels, commonMistakes, easier, harder, demoSearch
+        case confirmation, animation
     }
 
     public init(from decoder: Decoder) throws {
@@ -66,6 +108,14 @@ public struct Drill: Identifiable, Codable, Hashable, Sendable {
         difficulty = try container.decode(Int.self, forKey: .difficulty)
         reps = try container.decode(String.self, forKey: .reps)
         id = try container.decodeIfPresent(String.self, forKey: .id) ?? Drill.slug(from: name)
+        why = try container.decodeIfPresent(String.self, forKey: .why) ?? ""
+        keyFeels = try container.decodeIfPresent([String].self, forKey: .keyFeels) ?? []
+        commonMistakes = try container.decodeIfPresent([String].self, forKey: .commonMistakes) ?? []
+        easier = try container.decodeIfPresent(String.self, forKey: .easier) ?? ""
+        harder = try container.decodeIfPresent(String.self, forKey: .harder) ?? ""
+        demoSearch = try container.decodeIfPresent(String.self, forKey: .demoSearch) ?? ""
+        confirmation = try container.decodeIfPresent([String].self, forKey: .confirmation) ?? []
+        animation = try container.decodeIfPresent(DrillAnimationSpec.self, forKey: .animation)
     }
 }
 
@@ -100,11 +150,13 @@ public struct SuccessMetric: Equatable, Sendable {
     public var requiredMakes: Int
     public var requiredAttempts: Int
     public var summary: String
+    public var isParseable: Bool
 
-    public init(requiredMakes: Int, requiredAttempts: Int, summary: String) {
+    public init(requiredMakes: Int, requiredAttempts: Int, summary: String, isParseable: Bool = true) {
         self.requiredMakes = requiredMakes
         self.requiredAttempts = requiredAttempts
         self.summary = summary
+        self.isParseable = isParseable
     }
 
     public func isHit(makes: Int, attempts: Int) -> Bool {
@@ -128,6 +180,6 @@ public struct SuccessMetric: Equatable, Sendable {
             }
         }
 
-        return SuccessMetric(requiredMakes: 1, requiredAttempts: 1, summary: text)
+        return SuccessMetric(requiredMakes: 1, requiredAttempts: 1, summary: text, isParseable: false)
     }
 }

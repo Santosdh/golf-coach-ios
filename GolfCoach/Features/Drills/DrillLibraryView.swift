@@ -81,66 +81,6 @@ private struct DrillRow: View {
     }
 }
 
-struct DrillDetailView: View {
-    let drill: Drill
-    @Query private var storedResults: [DrillResultEntity]
-
-    private var results: [DrillResult] {
-        storedResults
-            .map(PracticeMapping.result(from:))
-            .filter { $0.drillID == drill.id }
-            .sorted { $0.date > $1.date }
-    }
-
-    var body: some View {
-        List {
-            Section("Target") {
-                Text(targetLabel)
-                Text("Difficulty \(drill.difficulty)")
-                Text(drill.reps)
-            }
-            Section("Setup") {
-                ForEach(Array(drill.setup.enumerated()), id: \.offset) { index, step in
-                    Text("\(index + 1). \(step)")
-                }
-            }
-            Section("Success metric") {
-                Text(drill.success)
-            }
-            Section("Results") {
-                if results.isEmpty {
-                    Text("No logged results yet.")
-                        .foregroundStyle(.secondary)
-                } else {
-                    if let rate = PracticeStats.successRate(results: results, drillID: drill.id) {
-                        LabeledContent("Success rate", value: String(format: "%.0f%%", rate * 100))
-                    }
-                    ForEach(results) { result in
-                        HStack {
-                            Text(Formatters.roundDate.string(from: result.date))
-                            Spacer()
-                            Text("\(result.makes)/\(result.attempts)")
-                            if result.hitSuccessMetric {
-                                Image(systemName: "checkmark.circle.fill")
-                                    .foregroundStyle(GolfTheme.fairway)
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        .navigationTitle(drill.name)
-        .navigationBarTitleDisplayMode(.inline)
-    }
-
-    private var targetLabel: String {
-        switch drill.drillTarget {
-        case .stat(let key): return key.displayName
-        case .fault(let name): return "Fault: \(name)"
-        }
-    }
-}
-
 private enum DrillFilter: String, CaseIterable, Identifiable {
     case all, stats, faults
     var id: String { rawValue }
