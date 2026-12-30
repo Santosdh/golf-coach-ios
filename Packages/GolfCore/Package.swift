@@ -13,7 +13,10 @@ let package = Package(
     targets: [
         .target(
             name: "GolfCore",
-            path: "Sources/GolfCore"
+            path: "Sources/GolfCore",
+            resources: [
+                .process("Resources"),
+            ]
         ),
         .testTarget(
             name: "GolfCoreTests",

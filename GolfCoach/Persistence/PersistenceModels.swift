@@ -132,6 +132,90 @@ final class HoleScoreEntity {
     }
 }
 
+@Model
+final class PracticeSessionEntity {
+    @Attribute(.unique) var id: UUID
+    var date: Date
+    var durationMinutes: Int
+    var locationRaw: String
+    var focusRaw: String
+    var drillID: String?
+    var repsMade: Int?
+    var repsAttempted: Int?
+    var notes: String
+
+    init(
+        id: UUID = UUID(),
+        date: Date,
+        durationMinutes: Int,
+        locationRaw: String,
+        focusRaw: String,
+        drillID: String?,
+        repsMade: Int?,
+        repsAttempted: Int?,
+        notes: String
+    ) {
+        self.id = id
+        self.date = date
+        self.durationMinutes = durationMinutes
+        self.locationRaw = locationRaw
+        self.focusRaw = focusRaw
+        self.drillID = drillID
+        self.repsMade = repsMade
+        self.repsAttempted = repsAttempted
+        self.notes = notes
+    }
+}
+
+@Model
+final class DrillResultEntity {
+    @Attribute(.unique) var id: UUID
+    var drillID: String
+    var sessionID: UUID
+    var date: Date
+    var makes: Int
+    var attempts: Int
+    var hitSuccessMetric: Bool
+
+    init(
+        id: UUID = UUID(),
+        drillID: String,
+        sessionID: UUID,
+        date: Date,
+        makes: Int,
+        attempts: Int,
+        hitSuccessMetric: Bool
+    ) {
+        self.id = id
+        self.drillID = drillID
+        self.sessionID = sessionID
+        self.date = date
+        self.makes = makes
+        self.attempts = attempts
+        self.hitSuccessMetric = hitSuccessMetric
+    }
+}
+
+@Model
+final class GolferSettingsEntity {
+    @Attribute(.unique) var id: String
+    var targetBand: Int
+    var statsWindow: Int
+    var benchmarkOverridesJSON: Data
+
+    init(
+        id: String = "default",
+        targetBand: Int = 15,
+        statsWindow: Int = 10,
+        benchmarkOverridesJSON: Data = Data()
+    ) {
+        self.id = id
+        self.targetBand = targetBand
+        self.statsWindow = statsWindow
+        self.benchmarkOverridesJSON = benchmarkOverridesJSON
+    }
+}
+
 enum PersistenceController {
     static let schema = Schema([
         CourseEntity.self,
@@ -139,6 +223,9 @@ enum PersistenceController {
         HoleLayoutEntity.self,
         RoundEntity.self,
         HoleScoreEntity.self,
+        PracticeSessionEntity.self,
+        DrillResultEntity.self,
+        GolferSettingsEntity.self,
     ])
 
     static func makeContainer(inMemory: Bool = false) throws -> ModelContainer {

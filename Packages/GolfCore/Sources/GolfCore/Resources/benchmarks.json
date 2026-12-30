@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "label": "typical",
+  "notes": "Typical amateur averages from coaching estimates, not tied to one dataset. Replace this file to update the shipped table. Users can also edit values in the app.",
+  "defaultBand": 15,
+  "benchmarks": [
+    {"band": 0, "scoringAvg": 72, "fairwaysPct": 60, "girPct": 65, "puttsPerRound": 29.5, "threePuttRate": 3, "upAndDownPct": 55, "sandSavePct": 50, "penaltiesPerRound": 0.3},
+    {"band": 5, "scoringAvg": 77, "fairwaysPct": 55, "girPct": 50, "puttsPerRound": 30.5, "threePuttRate": 5, "upAndDownPct": 45, "sandSavePct": 40, "penaltiesPerRound": 0.6},
+    {"band": 10, "scoringAvg": 82, "fairwaysPct": 50, "girPct": 38, "puttsPerRound": 31.5, "threePuttRate": 7, "upAndDownPct": 35, "sandSavePct": 30, "penaltiesPerRound": 1.0},
+    {"band": 15, "scoringAvg": 87, "fairwaysPct": 46, "girPct": 28, "puttsPerRound": 32.5, "threePuttRate": 9, "upAndDownPct": 27, "sandSavePct": 22, "penaltiesPerRound": 1.4},
+    {"band": 20, "scoringAvg": 92, "fairwaysPct": 42, "girPct": 20, "puttsPerRound": 33.5, "threePuttRate": 11, "upAndDownPct": 20, "sandSavePct": 15, "penaltiesPerRound": 1.8},
+    {"band": 25, "scoringAvg": 97, "fairwaysPct": 38, "girPct": 13, "puttsPerRound": 34.5, "threePuttRate": 13, "upAndDownPct": 15, "sandSavePct": 10, "penaltiesPerRound": 2.3},
+    {"band": 30, "scoringAvg": 102, "fairwaysPct": 34, "girPct": 8, "puttsPerRound": 35.5, "threePuttRate": 15, "upAndDownPct": 10, "sandSavePct": 6, "penaltiesPerRound": 2.8}
+  ]
+}
