@@ -9,8 +9,7 @@ struct CourseListView: View {
     @State private var isCreating = false
 
     var body: some View {
-        NavigationStack {
-            Group {
+        Group {
                 if courses.isEmpty {
                     EmptyStateView(
                         title: "No courses yet",
@@ -49,7 +48,6 @@ struct CourseListView: View {
             .sheet(item: $editorCourse) { course in
                 CourseEditorView(course: course)
             }
-        }
     }
 
     private func delete(at offsets: IndexSet) {

@@ -8,21 +8,38 @@
 
 /* Begin PBXBuildFile section */
 		0A05AA612AE95CC1CC2B82A2 /* GolfCoachUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1948FAFC20BB3C05D60F26B0 /* GolfCoachUITests.swift */; };
+		11658184B1CE57BA1806E5E8 /* DrillSceneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F0CF7DBC2616A3B25D5B3F5 /* DrillSceneView.swift */; };
+		125158E710B714B0C5F2160A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D85765FB9AA8B064C34CEB70 /* SettingsView.swift */; };
 		19C5D38F1B7D250C07D75A70 /* HandicapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7AD74E365B3A7346B351573 /* HandicapView.swift */; };
+		2440373BF62073A1044D6908 /* PracticeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFD786254BFCB5BC7EE43158 /* PracticeDetailView.swift */; };
 		2E407A9A6E90D7A748F5FD79 /* CourseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC8FB27E93724DA60077118B /* CourseListView.swift */; };
 		3056F6A9DA51D0944E1D62D0 /* PersistenceModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D885429563A081128AE1F14D /* PersistenceModels.swift */; };
+		433742821C85CE18B009E0D7 /* GolfCore in Frameworks */ = {isa = PBXBuildFile; productRef = CF06F85342ABEF759DC31B03 /* GolfCore */; };
+		457D126E922955F68773CF80 /* DrillSceneSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9A785811B230C4849B830BA /* DrillSceneSnapshotTests.swift */; };
 		470096FF3E0C47BDF8E541CB /* StartRoundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6C95905100A852F4F5429CD /* StartRoundView.swift */; };
+		5875CC8403CBC97723BF2DA9 /* DrillScenePainter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B1B2549DF048B48EC27DF26 /* DrillScenePainter.swift */; };
+		5C65D9558E22D9E2FEDD6D31 /* DrillSceneArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08914C4365F712114C46932A /* DrillSceneArt.swift */; };
+		62BA05C46BD6730858F5E331 /* GapAnalysisView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828E5650D37FACA91E329CFF /* GapAnalysisView.swift */; };
+		64ECBB60F7BF802F30B548E8 /* DrillDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D27A74942E798E8B8E55FF9B /* DrillDetailView.swift */; };
 		6B1BA676DCEB43A96B3AC66B /* RoundListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 534C36797F6AD27BA0E9729E /* RoundListView.swift */; };
 		7D24599B53E8D17CC0FFD9D1 /* RoundDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F804313D826A1AA703513D4F /* RoundDetailView.swift */; };
 		7F7DFD5E36E07CA9D3F046ED /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE386DD5CD0DF3A95A1501B6 /* RootTabView.swift */; };
+		834F3B0A060048E831AA583E /* DemoDataSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 306B15FDE4010C423827F28E /* DemoDataSeeder.swift */; };
 		91BC73A3877CED231A98BE2D /* GolfCoachApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71EB14B3C8946F018E4D4BF0 /* GolfCoachApp.swift */; };
+		937E8BAD8A2BB7B1199ED7A2 /* DrillScenePlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 685C2225D3430DB5D7AE3721 /* DrillScenePlayback.swift */; };
 		9C72C0948C94B0AA88C6852F /* CourseEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24278C9FC93C1735E7C8C9EB /* CourseEditorView.swift */; };
 		B48A29DF1E16C184F83EA714 /* RoundEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 098F996F3436742AD25057F5 /* RoundEntryView.swift */; };
 		BD817DBCECF3BB4EAFA9A961 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 90058E0913A371F0BA46765C /* Assets.xcassets */; };
+		C1A4C45D5C61115337E66B2B /* PracticeEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C9CD01F70D97192390E79B /* PracticeEditorView.swift */; };
 		C51E20A0F7BD10C8A16E4D73 /* StatsDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3A8F20BB0F8549B55982F39 /* StatsDashboardView.swift */; };
 		C88102E71F5B28CC87AEFF99 /* GolfMapping.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3280F7604C6FFEFF26DB9D9F /* GolfMapping.swift */; };
 		D0708945C028CEDBC82E82F3 /* GolfTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC1085E20BDDB358CD331805 /* GolfTheme.swift */; };
+		D18999BB9D9130333179AD9C /* DrillLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D59DACB0A2B25CFEFD81C40 /* DrillLibraryView.swift */; };
+		DA76E315A52B6C73C3719D7F /* DrillScenePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D161EBAC69C11D323728AB0 /* DrillScenePalette.swift */; };
+		DE8251F601A47273EE45BD12 /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4F7671DD458F2A10646F667 /* MoreView.swift */; };
+		F4ACA3A20AF9D3AD046D427A /* DrillGolfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B674DD651AB6A7EBF91153E /* DrillGolfer.swift */; };
 		F4FD40EB3FBD5314219CADD0 /* GolfCore in Frameworks */ = {isa = PBXBuildFile; productRef = 63B8602D62E37973BE5B0DBA /* GolfCore */; };
+		F5818897A5BE50B5EA2AC06E /* PracticeListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4A1D0862F35B6B5B822775 /* PracticeListView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -33,22 +50,46 @@
 			remoteGlobalIDString = BD229C88BF2872EE61CFE61D;
 			remoteInfo = GolfCoach;
 		};
+		EEE5236DAED3F434E865F482 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 92E38BAA63C0801DBCD0782C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BD229C88BF2872EE61CFE61D;
+			remoteInfo = GolfCoach;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		08914C4365F712114C46932A /* DrillSceneArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillSceneArt.swift; sourceTree = "<group>"; };
 		098F996F3436742AD25057F5 /* RoundEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundEntryView.swift; sourceTree = "<group>"; };
 		1948FAFC20BB3C05D60F26B0 /* GolfCoachUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GolfCoachUITests.swift; sourceTree = "<group>"; };
+		1B1B2549DF048B48EC27DF26 /* DrillScenePainter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillScenePainter.swift; sourceTree = "<group>"; };
 		24278C9FC93C1735E7C8C9EB /* CourseEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseEditorView.swift; sourceTree = "<group>"; };
+		2D161EBAC69C11D323728AB0 /* DrillScenePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillScenePalette.swift; sourceTree = "<group>"; };
+		306B15FDE4010C423827F28E /* DemoDataSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoDataSeeder.swift; sourceTree = "<group>"; };
 		3280F7604C6FFEFF26DB9D9F /* GolfMapping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GolfMapping.swift; sourceTree = "<group>"; };
+		4D59DACB0A2B25CFEFD81C40 /* DrillLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillLibraryView.swift; sourceTree = "<group>"; };
 		534C36797F6AD27BA0E9729E /* RoundListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundListView.swift; sourceTree = "<group>"; };
+		5F0CF7DBC2616A3B25D5B3F5 /* DrillSceneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillSceneView.swift; sourceTree = "<group>"; };
 		634C660AE43964EC74DFD6B6 /* GolfCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = GolfCore; path = Packages/GolfCore; sourceTree = SOURCE_ROOT; };
+		685C2225D3430DB5D7AE3721 /* DrillScenePlayback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillScenePlayback.swift; sourceTree = "<group>"; };
 		71EB14B3C8946F018E4D4BF0 /* GolfCoachApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GolfCoachApp.swift; sourceTree = "<group>"; };
+		7B674DD651AB6A7EBF91153E /* DrillGolfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillGolfer.swift; sourceTree = "<group>"; };
+		828E5650D37FACA91E329CFF /* GapAnalysisView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GapAnalysisView.swift; sourceTree = "<group>"; };
 		90058E0913A371F0BA46765C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		90C9CD01F70D97192390E79B /* PracticeEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeEditorView.swift; sourceTree = "<group>"; };
+		9B6D9FC0B2D068F0C7808DC0 /* GolfCoachTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GolfCoachTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AFD786254BFCB5BC7EE43158 /* PracticeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeDetailView.swift; sourceTree = "<group>"; };
 		B0925576BF9FA875D6A26C1D /* GolfCoach.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GolfCoach.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4F7671DD458F2A10646F667 /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
 		B6C95905100A852F4F5429CD /* StartRoundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartRoundView.swift; sourceTree = "<group>"; };
+		BC4A1D0862F35B6B5B822775 /* PracticeListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeListView.swift; sourceTree = "<group>"; };
 		C7AD74E365B3A7346B351573 /* HandicapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandicapView.swift; sourceTree = "<group>"; };
+		C9A785811B230C4849B830BA /* DrillSceneSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillSceneSnapshotTests.swift; sourceTree = "<group>"; };
 		CC8FB27E93724DA60077118B /* CourseListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseListView.swift; sourceTree = "<group>"; };
 		CCCBD30B888DC7B4687601D1 /* GolfCoachUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GolfCoachUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D27A74942E798E8B8E55FF9B /* DrillDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrillDetailView.swift; sourceTree = "<group>"; };
+		D85765FB9AA8B064C34CEB70 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		D885429563A081128AE1F14D /* PersistenceModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceModels.swift; sourceTree = "<group>"; };
 		E3A8F20BB0F8549B55982F39 /* StatsDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsDashboardView.swift; sourceTree = "<group>"; };
 		EC1085E20BDDB358CD331805 /* GolfTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GolfTheme.swift; sourceTree = "<group>"; };
@@ -65,12 +106,21 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		388471D79DD987497FBE264D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				433742821C85CE18B009E0D7 /* GolfCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		0255D5C4F46ABF97EB2E72CE /* Persistence */ = {
 			isa = PBXGroup;
 			children = (
+				306B15FDE4010C423827F28E /* DemoDataSeeder.swift */,
 				3280F7604C6FFEFF26DB9D9F /* GolfMapping.swift */,
 				D885429563A081128AE1F14D /* PersistenceModels.swift */,
 			);
@@ -80,9 +130,14 @@
 		0C1254C68B5037A76C6D20A2 /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				5013286F9C91E9A2BBE8B2F2 /* Coach */,
 				0D2F3BB27126415B328920BE /* Courses */,
+				2CC3077866F00536649A71A5 /* Drills */,
 				89AAC767E392CFD3E89223B6 /* Handicap */,
+				4D39E30560FFA701D5879822 /* More */,
+				B5B8FD3D90A8E5C87DAC7B43 /* Practice */,
 				0CE426C34B5E88E077541652 /* Rounds */,
+				3286A25F721EF26C732530EB /* Settings */,
 				ADB5DE5BE8C4A78D27B7D9EF /* Shared */,
 				2A6FE065B6C022F7A5C99AB3 /* Stats */,
 			);
@@ -136,6 +191,45 @@
 			path = GolfCoachUITests;
 			sourceTree = "<group>";
 		};
+		2CC3077866F00536649A71A5 /* Drills */ = {
+			isa = PBXGroup;
+			children = (
+				D27A74942E798E8B8E55FF9B /* DrillDetailView.swift */,
+				7B674DD651AB6A7EBF91153E /* DrillGolfer.swift */,
+				4D59DACB0A2B25CFEFD81C40 /* DrillLibraryView.swift */,
+				08914C4365F712114C46932A /* DrillSceneArt.swift */,
+				1B1B2549DF048B48EC27DF26 /* DrillScenePainter.swift */,
+				2D161EBAC69C11D323728AB0 /* DrillScenePalette.swift */,
+				685C2225D3430DB5D7AE3721 /* DrillScenePlayback.swift */,
+				5F0CF7DBC2616A3B25D5B3F5 /* DrillSceneView.swift */,
+			);
+			path = Drills;
+			sourceTree = "<group>";
+		};
+		3286A25F721EF26C732530EB /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				D85765FB9AA8B064C34CEB70 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		4D39E30560FFA701D5879822 /* More */ = {
+			isa = PBXGroup;
+			children = (
+				B4F7671DD458F2A10646F667 /* MoreView.swift */,
+			);
+			path = More;
+			sourceTree = "<group>";
+		};
+		5013286F9C91E9A2BBE8B2F2 /* Coach */ = {
+			isa = PBXGroup;
+			children = (
+				828E5650D37FACA91E329CFF /* GapAnalysisView.swift */,
+			);
+			path = Coach;
+			sourceTree = "<group>";
+		};
 		5234DB2DA03E6F1B05348398 /* Packages */ = {
 			isa = PBXGroup;
 			children = (
@@ -160,10 +254,19 @@
 			path = Handicap;
 			sourceTree = "<group>";
 		};
+		A409029158DCBB06940C3CB5 /* GolfCoachTests */ = {
+			isa = PBXGroup;
+			children = (
+				C9A785811B230C4849B830BA /* DrillSceneSnapshotTests.swift */,
+			);
+			path = GolfCoachTests;
+			sourceTree = "<group>";
+		};
 		AC1436328FC0D77CA2DAF820 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				B0925576BF9FA875D6A26C1D /* GolfCoach.app */,
+				9B6D9FC0B2D068F0C7808DC0 /* GolfCoachTests.xctest */,
 				CCCBD30B888DC7B4687601D1 /* GolfCoachUITests.xctest */,
 			);
 			name = Products;
@@ -175,6 +278,16 @@
 				EC1085E20BDDB358CD331805 /* GolfTheme.swift */,
 			);
 			path = Shared;
+			sourceTree = "<group>";
+		};
+		B5B8FD3D90A8E5C87DAC7B43 /* Practice */ = {
+			isa = PBXGroup;
+			children = (
+				AFD786254BFCB5BC7EE43158 /* PracticeDetailView.swift */,
+				90C9CD01F70D97192390E79B /* PracticeEditorView.swift */,
+				BC4A1D0862F35B6B5B822775 /* PracticeListView.swift */,
+			);
+			path = Practice;
 			sourceTree = "<group>";
 		};
 		B5F5A0097C34E8CBBCBECAE6 /* App */ = {
@@ -190,6 +303,7 @@
 			isa = PBXGroup;
 			children = (
 				12A494EE711F30B0638147A3 /* GolfCoach */,
+				A409029158DCBB06940C3CB5 /* GolfCoachTests */,
 				2C2737B70607BF651CB998CA /* GolfCoachUITests */,
 				5234DB2DA03E6F1B05348398 /* Packages */,
 				AC1436328FC0D77CA2DAF820 /* Products */,
@@ -199,6 +313,26 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		597EC54CAE70A5E86959261E /* GolfCoachTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B23C1B23D94CB752A48FC0D /* Build configuration list for PBXNativeTarget "GolfCoachTests" */;
+			buildPhases = (
+				A0D8DCE5DA203CDA592838BB /* Sources */,
+				388471D79DD987497FBE264D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5CF2899D60E8BA1A787237C8 /* PBXTargetDependency */,
+			);
+			name = GolfCoachTests;
+			packageProductDependencies = (
+				CF06F85342ABEF759DC31B03 /* GolfCore */,
+			);
+			productName = GolfCoachTests;
+			productReference = 9B6D9FC0B2D068F0C7808DC0 /* GolfCoachTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		94C5F0928274056F78EAA963 /* GolfCoachUITests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 9C8B08329D1879A92DD88D0E /* Build configuration list for PBXNativeTarget "GolfCoachUITests" */;
@@ -246,6 +380,10 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					597EC54CAE70A5E86959261E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
 					94C5F0928274056F78EAA963 = {
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
@@ -275,6 +413,7 @@
 			projectRoot = "";
 			targets = (
 				BD229C88BF2872EE61CFE61D /* GolfCoach */,
+				597EC54CAE70A5E86959261E /* GolfCoachTests */,
 				94C5F0928274056F78EAA963 /* GolfCoachUITests */,
 			);
 		};
@@ -300,21 +439,44 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A0D8DCE5DA203CDA592838BB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				457D126E922955F68773CF80 /* DrillSceneSnapshotTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A8A7DB33C5926F962B8F0630 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				9C72C0948C94B0AA88C6852F /* CourseEditorView.swift in Sources */,
 				2E407A9A6E90D7A748F5FD79 /* CourseListView.swift in Sources */,
+				834F3B0A060048E831AA583E /* DemoDataSeeder.swift in Sources */,
+				64ECBB60F7BF802F30B548E8 /* DrillDetailView.swift in Sources */,
+				F4ACA3A20AF9D3AD046D427A /* DrillGolfer.swift in Sources */,
+				D18999BB9D9130333179AD9C /* DrillLibraryView.swift in Sources */,
+				5C65D9558E22D9E2FEDD6D31 /* DrillSceneArt.swift in Sources */,
+				5875CC8403CBC97723BF2DA9 /* DrillScenePainter.swift in Sources */,
+				DA76E315A52B6C73C3719D7F /* DrillScenePalette.swift in Sources */,
+				937E8BAD8A2BB7B1199ED7A2 /* DrillScenePlayback.swift in Sources */,
+				11658184B1CE57BA1806E5E8 /* DrillSceneView.swift in Sources */,
+				62BA05C46BD6730858F5E331 /* GapAnalysisView.swift in Sources */,
 				91BC73A3877CED231A98BE2D /* GolfCoachApp.swift in Sources */,
 				C88102E71F5B28CC87AEFF99 /* GolfMapping.swift in Sources */,
 				D0708945C028CEDBC82E82F3 /* GolfTheme.swift in Sources */,
 				19C5D38F1B7D250C07D75A70 /* HandicapView.swift in Sources */,
+				DE8251F601A47273EE45BD12 /* MoreView.swift in Sources */,
 				3056F6A9DA51D0944E1D62D0 /* PersistenceModels.swift in Sources */,
+				2440373BF62073A1044D6908 /* PracticeDetailView.swift in Sources */,
+				C1A4C45D5C61115337E66B2B /* PracticeEditorView.swift in Sources */,
+				F5818897A5BE50B5EA2AC06E /* PracticeListView.swift in Sources */,
 				7F7DFD5E36E07CA9D3F046ED /* RootTabView.swift in Sources */,
 				7D24599B53E8D17CC0FFD9D1 /* RoundDetailView.swift in Sources */,
 				B48A29DF1E16C184F83EA714 /* RoundEntryView.swift in Sources */,
 				6B1BA676DCEB43A96B3AC66B /* RoundListView.swift in Sources */,
+				125158E710B714B0C5F2160A /* SettingsView.swift in Sources */,
 				470096FF3E0C47BDF8E541CB /* StartRoundView.swift in Sources */,
 				C51E20A0F7BD10C8A16E4D73 /* StatsDashboardView.swift in Sources */,
 			);
@@ -323,6 +485,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		5CF2899D60E8BA1A787237C8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BD229C88BF2872EE61CFE61D /* GolfCoach */;
+			targetProxy = EEE5236DAED3F434E865F482 /* PBXContainerItemProxy */;
+		};
 		95BE9E2EB1B23422CD5B5BA4 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = BD229C88BF2872EE61CFE61D /* GolfCoach */;
@@ -345,6 +512,23 @@
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = GolfCoach;
+			};
+			name = Release;
+		};
+		7075E68EE82B35D4CDE6835D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.golfcoach.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GolfCoach.app/GolfCoach";
 			};
 			name = Release;
 		};
@@ -544,6 +728,23 @@
 			};
 			name = Debug;
 		};
+		F89AACDA92FFD90ED773AEA0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.golfcoach.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GolfCoach.app/GolfCoach";
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -561,6 +762,15 @@
 			buildConfigurations = (
 				B95454C3CDBCF66667736677 /* Debug */,
 				8D1FB6DC6017E207385BAC53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3B23C1B23D94CB752A48FC0D /* Build configuration list for PBXNativeTarget "GolfCoachTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F89AACDA92FFD90ED773AEA0 /* Debug */,
+				7075E68EE82B35D4CDE6835D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
@@ -585,6 +795,10 @@
 
 /* Begin XCSwiftPackageProductDependency section */
 		63B8602D62E37973BE5B0DBA /* GolfCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GolfCore;
+		};
+		CF06F85342ABEF759DC31B03 /* GolfCore */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = GolfCore;
 		};

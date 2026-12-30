@@ -16,6 +16,9 @@ struct GolfCoachApp: App {
     var body: some Scene {
         WindowGroup {
             RootTabView()
+                .onAppear {
+                    DemoDataSeeder.seedIfNeeded(container: container)
+                }
         }
         .modelContainer(container)
     }

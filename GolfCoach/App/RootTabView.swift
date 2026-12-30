@@ -11,13 +11,17 @@ struct RootTabView: View {
                 .tabItem { Label("Stats", systemImage: "chart.xyaxis.line") }
                 .accessibilityIdentifier("tab.stats")
 
-            HandicapView()
-                .tabItem { Label("Handicap", systemImage: "number") }
-                .accessibilityIdentifier("tab.handicap")
+            PracticeListView()
+                .tabItem { Label("Practice", systemImage: "figure.golf") }
+                .accessibilityIdentifier("tab.practice")
 
-            CourseListView()
-                .tabItem { Label("Courses", systemImage: "map") }
-                .accessibilityIdentifier("tab.courses")
+            DrillLibraryView()
+                .tabItem { Label("Drills", systemImage: "list.bullet.clipboard") }
+                .accessibilityIdentifier("tab.drills")
+
+            MoreView()
+                .tabItem { Label("More", systemImage: "ellipsis.circle") }
+                .accessibilityIdentifier("tab.more")
         }
         .tint(GolfTheme.fairway)
     }

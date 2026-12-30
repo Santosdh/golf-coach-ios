@@ -43,7 +43,22 @@ targets:
         TARGETED_DEVICE_FAMILY: "1"
     scheme:
       testTargets:
+        - GolfCoachTests
         - GolfCoachUITests
+  GolfCoachTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: GolfCoachTests
+    dependencies:
+      - target: GolfCoach
+      - package: GolfCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.golfcoach.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/GolfCoach.app/GolfCoach"
+        BUNDLE_LOADER: "$(TEST_HOST)"
   GolfCoachUITests:
     type: bundle.ui-testing
     platform: iOS

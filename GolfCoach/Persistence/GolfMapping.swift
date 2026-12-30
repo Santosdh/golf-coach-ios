@@ -158,6 +158,90 @@ enum GolfMapping {
     }
 }
 
+enum PracticeMapping {
+    static func session(from entity: PracticeSessionEntity) -> PracticeSession {
+        PracticeSession(
+            id: entity.id,
+            date: entity.date,
+            durationMinutes: entity.durationMinutes,
+            location: PracticeLocation(rawValue: entity.locationRaw) ?? .range,
+            focus: PracticeFocus(rawValue: entity.focusRaw) ?? .irons,
+            drillID: entity.drillID,
+            repsMade: entity.repsMade,
+            repsAttempted: entity.repsAttempted,
+            notes: entity.notes
+        )
+    }
+
+    static func entity(from session: PracticeSession) -> PracticeSessionEntity {
+        PracticeSessionEntity(
+            id: session.id,
+            date: session.date,
+            durationMinutes: session.durationMinutes,
+            locationRaw: session.location.rawValue,
+            focusRaw: session.focus.rawValue,
+            drillID: session.drillID,
+            repsMade: session.repsMade,
+            repsAttempted: session.repsAttempted,
+            notes: session.notes
+        )
+    }
+
+    static func apply(_ session: PracticeSession, to entity: PracticeSessionEntity) {
+        entity.date = session.date
+        entity.durationMinutes = session.durationMinutes
+        entity.locationRaw = session.location.rawValue
+        entity.focusRaw = session.focus.rawValue
+        entity.drillID = session.drillID
+        entity.repsMade = session.repsMade
+        entity.repsAttempted = session.repsAttempted
+        entity.notes = session.notes
+    }
+
+    static func result(from entity: DrillResultEntity) -> DrillResult {
+        DrillResult(
+            id: entity.id,
+            drillID: entity.drillID,
+            sessionID: entity.sessionID,
+            date: entity.date,
+            makes: entity.makes,
+            attempts: entity.attempts,
+            hitSuccessMetric: entity.hitSuccessMetric
+        )
+    }
+}
+
+enum SettingsStore {
+    static func current(in context: ModelContext) -> GolferSettingsEntity {
+        let descriptor = FetchDescriptor<GolferSettingsEntity>()
+        if let existing = try? context.fetch(descriptor).first {
+            return existing
+        }
+        let created = GolferSettingsEntity()
+        context.insert(created)
+        try? context.save()
+        return created
+    }
+
+    static func overrides(from settings: GolferSettingsEntity) -> [TypicalBenchmark] {
+        guard !settings.benchmarkOverridesJSON.isEmpty else { return [] }
+        return (try? JSONDecoder().decode([TypicalBenchmark].self, from: settings.benchmarkOverridesJSON)) ?? []
+    }
+
+    static func saveOverrides(_ overrides: [TypicalBenchmark], to settings: GolferSettingsEntity) {
+        settings.benchmarkOverridesJSON = (try? JSONEncoder().encode(overrides)) ?? Data()
+    }
+}
+
+enum CoachingCatalog {
+    static let benchmarks: BenchmarkTable = (try? SeedData.loadBenchmarks()) ?? BenchmarkTable(benchmarks: [])
+    static let drills: DrillLibrary = (try? SeedData.loadDrills()) ?? DrillLibrary(drills: [])
+
+    static func table(using settings: GolferSettingsEntity) -> BenchmarkTable {
+        benchmarks.applyingOverrides(SettingsStore.overrides(from: settings))
+    }
+}
+
 enum RoundStore {
     static func allRounds(in context: ModelContext) -> [Round] {
         let descriptor = FetchDescriptor<RoundEntity>(sortBy: [SortDescriptor(\.date, order: .reverse)])

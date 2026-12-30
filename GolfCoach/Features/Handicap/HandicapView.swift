@@ -11,7 +11,7 @@ struct HandicapView: View {
     }
 
     var body: some View {
-        NavigationStack {
+        Group {
             List {
                 Section {
                     VStack(alignment: .leading, spacing: 8) {

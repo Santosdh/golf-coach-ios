@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "notes": "Coach starter drill library. target is a stat key or fault:<name>. Coaching, confirmation, and animation caption text come from the coach. animation.scene is the structured scene type used by the app.",
+  "drills": [
+    {
+      "name": "Gate Start-Line Drill",
+      "category": "driver",
+      "target": "fairwaysPct",
+      "setup": [
+        "Push two tees or alignment sticks into the ground about 10 ft in front of the ball, a little wider than the ball",
+        "Aim at a target and hit drivers through the gate"
+      ],
+      "success": "7/10 balls start through the gate",
+      "difficulty": 2,
+      "reps": "10 balls x 2 sets",
+      "why": "Most missed fairways come from a bad starting direction, and the start line is mostly set by where the face points at impact. The gate gives instant feedback on face control.",
+      "keyFeels": [
+        "Clubface looking at the gate through impact",
+        "Smooth tempo, not a hit",
+        "Hold the finish facing the target"
+      ],
+      "commonMistakes": [
+        "Steering the club and decelerating",
+        "Making the gate too narrow too soon",
+        "Watching the gate instead of the ball"
+      ],
+      "easier": "Widen the gate to 6 ft and use a 3-wood or hybrid",
+      "harder": "Narrow the gate to 2 ft and move it to 20 ft away",
+      "demoSearch": "driver gate drill start line",
+      "confirmation": [
+        "Ball passes cleanly through the gate without touching the sticks",
+        "Ball curves only slightly after the gate",
+        "Impact mark is centered on the driver face (spray or face tape)",
+        "Balanced finish held facing the target"
+      ],
+      "animation": {
+        "scene": "startLine",
+        "caption": "Down-the-line view from behind the golfer: ball on a tee, two sticks forming a gate 10 ft ahead, target flag beyond. Correct: face square at impact, ball launches straight through the gate center. Incorrect: open face, ball starts right and hits the right stick, then slices away.",
+        "params": {
+          "variant": "gate",
+          "view": "downTheLine"
+        }
+      }
+    },
+    {
+      "name": "Fairway Corridor Challenge",
+      "category": "driver",
+      "target": "fairwaysPct",
+      "setup": [
+        "At the range, pick two flags or markers about 30 yd apart as fairway edges",
+        "Do the full pre-shot routine on every ball"
+      ],
+      "success": "6/10 finish inside the corridor",
+      "difficulty": 2,
+      "reps": "10 balls per session",
+      "why": "It turns range balls into on-course pressure by giving every shot a real target and a pass/fail result. Scores you can measure carry over to fairways hit better than mindless ball-beating does.",
+      "keyFeels": [
+        "Full pre-shot routine every ball",
+        "Commit to one shot shape",
+        "Aim at a small target inside the corridor"
+      ],
+      "commonMistakes": [
+        "Skipping the routine after a bad one",
+        "Changing swing thoughts mid-session",
+        "Aiming at the middle of the corridor without a specific spot"
+      ],
+      "easier": "Widen the corridor to 40 yd",
+      "harder": "Narrow it to 20 yd and alternate draw and fade targets",
+      "demoSearch": "driving range fairway challenge drill",
+      "confirmation": [
+        "Same pre-shot routine timing every ball",
+        "6+ of 10 balls finish between the corridor markers",
+        "Misses favor one side instead of both",
+        "Score is logged after every ball"
+      ],
+      "animation": {
+        "scene": "startLine",
+        "caption": "Overhead view: tee box, two flags marking a 30 yd corridor, ten ball-flight lines. Correct: most lines land inside the corridor and curve the same way. Incorrect: lines spray left and right, several finishing outside both edges.",
+        "params": {
+          "variant": "corridor",
+          "view": "overhead"
+        }
+      }
+    },
+    {
+      "name": "75% Tee Shot Control",
+      "category": "driver",
+      "target": "penaltiesPerRound",
+      "setup": [
+        "Hit driver at about 75% effort with a full finish",
+        "Alternate with 3-wood or hybrid at the same target"
+      ],
+      "success": "8/10 in play (inside a 40 yd corridor)",
+      "difficulty": 1,
+      "reps": "10 balls",
+      "why": "Penalties come from big misses, and big misses come from over-swinging. A controlled swing that finishes in balance cuts curve and keeps the ball in play while losing very little distance.",
+      "keyFeels": [
+        "Balanced finish you could hold for 3 seconds",
+        "Same rhythm as a 7-iron",
+        "Swing feels easy but contact is centered"
+      ],
+      "commonMistakes": [
+        "Easing off only in the downswing (decelerating)",
+        "Shortening the follow-through",
+        "Aiming at trouble instead of the safe side"
+      ],
+      "easier": "Use a hybrid or 3-wood only",
+      "harder": "Play 'tough holes' by picking a corridor with an imaginary hazard on one side",
+      "demoSearch": "controlled driver swing 75 percent fairways",
+      "confirmation": [
+        "Finish held in balance for 3 seconds",
+        "Centered strike on the face",
+        "Ball curve noticeably smaller than full-effort swings",
+        "Carry drops less than about 10% vs full swings"
+      ],
+      "animation": {
+        "scene": "tempo",
+        "caption": "Face-on view: golfer silhouette swinging with a tempo bar at the bottom. Correct: smooth swing, balanced finish, ball flight line stays in a wide fairway. Incorrect: fast over-swing, golfer falls off balance in the finish, ball curves out of bounds.",
+        "params": {
+          "variant": "balance",
+          "view": "faceOn"
+        }
+      }
+    },
+    {
+      "name": "Alignment Stick Station",
+      "category": "irons",
+      "target": "girPct",
+      "setup": [
+        "Put one stick on the target line just outside the ball and one parallel along your toe line",
+        "Hit 7-iron at a specific flag"
+      ],
+      "success": "6/10 finish within 10 yd of the target line and within 10 yd of the carry number",
+      "difficulty": 1,
+      "reps": "15 balls",
+      "why": "Many amateurs aim right of target without knowing it and then compensate with their swing. Sticks build correct aim so the swing doesn't have to fix the setup.",
+      "keyFeels": [
+        "Feet, hips, and shoulders parallel to the target line",
+        "Target line points at the flag, body line points slightly left (for righties)",
+        "Ball position steady relative to the stick"
+      ],
+      "commonMistakes": [
+        "Aligning feet but leaving shoulders open",
+        "Pointing the body line at the target",
+        "Never practicing without sticks"
+      ],
+      "easier": "Use half swings with a 9-iron",
+      "harder": "Remove the sticks every third ball and check your aim afterward",
+      "demoSearch": "alignment stick setup drill irons",
+      "confirmation": [
+        "Toe-line stick parallel to the target-line stick when checked from behind",
+        "Shoulder line matches the feet (club held across chest points parallel)",
+        "Ball starts on the target line",
+        "Fewer compensating pulls and pushes"
+      ],
+      "animation": {
+        "scene": "alignment",
+        "caption": "Down-the-line view: two parallel sticks on the ground (railroad tracks), with the outer rail pointing at the flag. Correct: feet, hips, and shoulders line up on the inner rail. Incorrect: feet aimed right of the flag while shoulders are open, and the swing path cuts across the ball.",
+        "params": {
+          "variant": "railroad",
+          "view": "downTheLine"
+        }
+      }
+    },
+    {
+      "name": "Ball-First Towel Drill",
+      "category": "irons",
+      "target": "fault:fat/thin contact",
+      "setup": [
+        "Lay a towel 4 in behind the ball",
+        "Hit irons without touching the towel, taking the divot after the ball"
+      ],
+      "success": "8/10 clean strikes without touching the towel",
+      "difficulty": 2,
+      "reps": "10 balls x 2 sets",
+      "why": "Solid iron contact needs the low point of the swing to be in front of the ball. The towel punishes fat shots right away and trains the weight to move forward.",
+      "keyFeels": [
+        "Weight on lead side at impact",
+        "Hands ahead of the ball",
+        "Divot starts after the ball"
+      ],
+      "commonMistakes": [
+        "Hanging back and flipping",
+        "Lifting up to avoid the towel (thin shots)",
+        "Putting the ball too far forward in the stance"
+      ],
+      "easier": "Move the towel to 6 in behind and use half swings",
+      "harder": "Move the towel to 2 in behind and use a full 6-iron",
+      "demoSearch": "towel drill ball first contact irons",
+      "confirmation": [
+        "Divot starts at or ahead of the ball position",
+        "Towel untouched",
+        "Crisp, compressed sound",
+        "Low-center face mark with foot spray"
+      ],
+      "animation": {
+        "scene": "lowPoint",
+        "caption": "Side view (face-on): ball on the ground, towel 4 in behind it, club arc shown as a dotted curve. Correct: arc bottoms out 2-4 in ahead of the ball and the divot appears after the ball. Incorrect: low point is behind the ball, the club hits the towel, and the shot comes out fat.",
+        "params": {
+          "variant": "towel",
+          "view": "side",
+          "towelInches": "4"
+        }
+      }
+    },
+    {
+      "name": "Approach Random Targets",
+      "category": "irons",
+      "target": "girPct",
+      "setup": [
+        "Change club and target on every ball (e.g. 150, 130, 170 yd)",
+        "Do the full routine each time, like on the course"
+      ],
+      "success": "5/10 finish inside a 15 yd circle around the target",
+      "difficulty": 3,
+      "reps": "10 balls",
+      "why": "Hitting the same club over and over feels good but doesn't carry over to the course. Random practice forces a new read and a full routine every shot, the way real approaches play.",
+      "keyFeels": [
+        "Fresh routine every ball",
+        "Pick a small target and see the shot",
+        "Accept the result and move on"
+      ],
+      "commonMistakes": [
+        "Rushing between balls",
+        "Picking the wrong club out of ego",
+        "Only counting good shots"
+      ],
+      "easier": "Use 2 clubs only and a 20 yd circle",
+      "harder": "Hit from slopes or rough with a 10 yd circle",
+      "demoSearch": "random practice approach shots golf",
+      "confirmation": [
+        "Different club and target every ball",
+        "Full routine visible each shot",
+        "5+ of 10 finish inside a 15 yd circle",
+        "No two balls hit in a row with the same club"
+      ],
+      "animation": {
+        "scene": "startLine",
+        "caption": "Overhead view: hitting bay with three flags at 130, 150, and 170 yd, each with a circle around it. Correct: each ball goes to a different flag and lands in its circle. Incorrect: the golfer rakes ball after ball to the same flag with the same club.",
+        "params": {
+          "variant": "targets",
+          "view": "overhead"
+        }
+      }
+    },
+    {
+      "name": "Wedge Distance Ladder",
+      "category": "wedges",
+      "target": "girPct",
+      "setup": [
+        "Hit to 40, 50, 60, 70, 80 yd targets in order",
+        "Use one wedge and control distance with backswing length (clock system)"
+      ],
+      "success": "4/5 rungs finish within 5 yd of the number",
+      "difficulty": 2,
+      "reps": "3 ladders",
+      "why": "Scoring zone shots (40-80 yd) are about distance control, not direction. A backswing-length system gives repeatable carries without trying to manipulate speed.",
+      "keyFeels": [
+        "Same tempo at every length",
+        "Backswing length changes the distance, not effort",
+        "Chest keeps turning through"
+      ],
+      "commonMistakes": [
+        "Decelerating on short shots",
+        "Making a long backswing with a short follow-through",
+        "Not knowing your actual carry numbers"
+      ],
+      "easier": "Use 3 rungs (40, 60, 80)",
+      "harder": "Go to 10 yd increments in random order",
+      "demoSearch": "wedge clock system distance control drill",
+      "confirmation": [
+        "Carries rise in even steps (about 10 yd per rung)",
+        "Same tempo at every length",
+        "Follow-through matches backswing length",
+        "4 of 5 rungs within 5 yd"
+      ],
+      "animation": {
+        "scene": "landingSpot",
+        "caption": "Face-on view: golfer with a clock face behind them; the lead arm points to 7:30, 9:00, and 10:30 on the backswing. Each length launches a ball to the matching yardage flag (40, 60, 80). Incorrect: long backswing that decelerates, so the ball comes up short.",
+        "params": {
+          "variant": "clock",
+          "view": "faceOn"
+        }
+      }
+    },
+    {
+      "name": "Chipping Landing Spot",
+      "category": "chipping",
+      "target": "upAndDownPct",
+      "setup": [
+        "Put a towel or hula hoop as the landing spot about 3 ft onto the green",
+        "Chip from the fringe to a hole 30 ft away"
+      ],
+      "success": "7/10 land on the spot and finish within 6 ft",
+      "difficulty": 1,
+      "reps": "20 balls",
+      "why": "Good chippers pick a landing spot and let the ball roll out. Training the landing spot builds touch faster than aiming at the hole.",
+      "keyFeels": [
+        "Eyes on the landing spot during setup",
+        "Quiet wrists, chest turn controls it",
+        "Weight favoring the lead foot"
+      ],
+      "commonMistakes": [
+        "Scooping to help the ball up",
+        "Landing it too far on and running long",
+        "Changing the landing spot every ball"
+      ],
+      "easier": "Use a bigger landing area and a hole 15 ft away",
+      "harder": "Use a towel landing spot from a rough lie",
+      "demoSearch": "chipping landing spot drill towel",
+      "confirmation": [
+        "Ball lands on or within a foot of the towel",
+        "Consistent roll-out after landing",
+        "Low, crisp contact with no scooping",
+        "Lead wrist flat at the finish"
+      ],
+      "animation": {
+        "scene": "landingSpot",
+        "caption": "Side view: fringe, a towel on the green, and the hole further on. Correct: short arc lands on the towel, then rolls out to the hole. Incorrect: wrists flip, the ball flies past the towel and rolls well past the hole (or is chunked short).",
+        "params": {
+          "variant": "towel",
+          "view": "side"
+        }
+      }
+    },
+    {
+      "name": "Up-and-Down Challenge",
+      "category": "chipping",
+      "target": "upAndDownPct",
+      "setup": [
+        "Pick 9 spots around the green with different lies (fringe, rough, downhill)",
+        "Chip and putt out from each spot, one ball per spot"
+      ],
+      "success": "4/9 saved in 2 or fewer",
+      "difficulty": 3,
+      "reps": "9 holes, 1 ball each",
+      "why": "It practices the real short-game job of getting down in two from varied lies, so you have to choose the right shot. The score tracks straight to upAndDownPct.",
+      "keyFeels": [
+        "Pick the shot that's easiest to get close",
+        "Commit to the read",
+        "Treat the putt like it matters"
+      ],
+      "commonMistakes": [
+        "Always using the lob wedge",
+        "Taking a mulligan",
+        "Practicing only easy lies"
+      ],
+      "easier": "Use fringe and light rough only",
+      "harder": "Include bunker and downhill lies; must make 5/9",
+      "demoSearch": "up and down short game challenge drill",
+      "confirmation": [
+        "Club choice matches the lie and the amount of green to work with",
+        "Chips finish inside about 6 ft most of the time",
+        "Every putt is holed out with a full routine",
+        "Score is tracked out of 9"
+      ],
+      "animation": {
+        "scene": "landingSpot",
+        "caption": "Overhead view of a green with 9 numbered ball positions around it. Correct: each ball takes a short chip path close to the hole, then a short putt drops (green check). Incorrect: chips leave long putts and two-putts (red X).",
+        "params": {
+          "variant": "nineBalls",
+          "view": "overhead"
+        }
+      }
+    },
+    {
+      "name": "One-Club Bump-and-Run",
+      "category": "chipping",
+      "target": "upAndDownPct",
+      "setup": [
+        "Use an 8-iron with a putting-style stroke",
+        "Chip to holes 20, 40, and 60 ft away"
+      ],
+      "success": "6/9 finish within 6 ft",
+      "difficulty": 1,
+      "reps": "3 balls per distance x 3",
+      "why": "Low-running chips are the highest-percentage shot around the green for most amateurs. A putting-style stroke with a lofted iron takes wrist flip out of it.",
+      "keyFeels": [
+        "Putting grip and stroke",
+        "Ball back of center",
+        "Rock the shoulders, wrists quiet"
+      ],
+      "commonMistakes": [
+        "Hinging the wrists",
+        "Using it when there's no green to roll on",
+        "Leaning back to lift it"
+      ],
+      "easier": "Use a 7-iron to a 20 ft hole only",
+      "harder": "Mix 6, 8, and PW to the same holes to learn roll ratios",
+      "demoSearch": "bump and run chip 8 iron putting stroke",
+      "confirmation": [
+        "Wrists stay quiet (no hinge visible)",
+        "Ball is airborne briefly and rolls most of the way",
+        "Consistent roll distance per club",
+        "6 of 9 finish within 6 ft"
+      ],
+      "animation": {
+        "scene": "landingSpot",
+        "caption": "Side view: ball back in the stance, 8-iron making a pendulum stroke from the shoulders. Ball hops onto the green and rolls to the hole (about one-third air, two-thirds roll). Incorrect: wrists hinge and the ball pops up and stops short.",
+        "params": {
+          "variant": "bump",
+          "view": "side"
+        }
+      }
+    },
+    {
+      "name": "Bunker Line Drill",
+      "category": "wedges",
+      "target": "sandSavePct",
+      "setup": [
+        "Draw a line in the sand with no ball",
+        "Open the face and make the club enter the sand 2 in behind the line, then add balls on the line"
+      ],
+      "success": "7/10 out of the bunker onto the green",
+      "difficulty": 2,
+      "reps": "10 swings no ball, then 10 balls",
+      "why": "Greenside bunker shots work by hitting the sand, not the ball. The line trains a consistent entry point so the sand throws the ball out.",
+      "keyFeels": [
+        "Open face, splash the sand",
+        "Weight forward, accelerate through",
+        "Full finish"
+      ],
+      "commonMistakes": [
+        "Trying to pick the ball clean",
+        "Stopping at impact",
+        "Not opening the face enough"
+      ],
+      "easier": "Use a flat lie with soft sand, no target",
+      "harder": "Use a buried or uphill lie to a tight pin",
+      "demoSearch": "bunker line drill sand entry",
+      "confirmation": [
+        "Club enters the sand at or just behind the line",
+        "A shallow, dollar-bill-sized splash of sand comes out",
+        "Ball lands on the green on a cushion of sand",
+        "Full finish, no stopping at impact"
+      ],
+      "animation": {
+        "scene": "bunkerEntry",
+        "caption": "Side view: bunker sand with a line drawn and a ball on it, open-faced wedge. Correct: club enters 2 in behind the ball and a sand spray carries the ball onto the green. Incorrect: club hits the ball first (skull over the green) or digs too deep and the ball stays in the bunker.",
+        "params": {
+          "variant": "line",
+          "view": "side"
+        }
+      }
+    },
+    {
+      "name": "Lag Putting Ladder",
+      "category": "putting",
+      "target": "threePuttRate",
+      "setup": [
+        "Place balls at 20, 30, and 40 ft",
+        "Mark a 3 ft circle around the hole (or use a tee box)"
+      ],
+      "success": "8/9 finish inside 3 ft",
+      "difficulty": 2,
+      "reps": "3 balls per distance x 3 rounds",
+      "why": "Most 3-putts come from bad distance on the first putt, not missed short ones. Leaving long putts inside 3 ft cuts 3-putts quickly.",
+      "keyFeels": [
+        "Look at the hole on practice strokes",
+        "Same rhythm, longer stroke for distance",
+        "Picture the ball dying at the hole"
+      ],
+      "commonMistakes": [
+        "Hitting harder instead of making a longer stroke",
+        "Focusing on line over speed",
+        "Rushing the routine"
+      ],
+      "easier": "Use a 5 ft circle at 20 and 30 ft only",
+      "harder": "Add 50 ft and uphill/downhill putts",
+      "demoSearch": "lag putting ladder drill 3 putts",
+      "confirmation": [
+        "Ball finishes inside the 3 ft circle",
+        "Misses finish past the hole about as often as short",
+        "Stroke length grows with distance while tempo stays the same",
+        "Very few leaves outside 3 ft"
+      ],
+      "animation": {
+        "scene": "puttLag",
+        "caption": "Overhead green view: balls at 20, 30, and 40 ft, a 3 ft circle around the hole, a stroke-length bar next to each ball. Correct: longer stroke for longer putts, and each ball dies in the circle. Incorrect: a short jabby stroke that rolls the ball far past or leaves it well short.",
+        "params": {
+          "variant": "ladder",
+          "view": "overhead"
+        }
+      }
+    },
+    {
+      "name": "Around-the-World 4-Footers",
+      "category": "putting",
+      "target": "puttsPerRound",
+      "setup": [
+        "Put 6 balls in a circle 4 ft from the hole",
+        "Hole them one after another; restart if you miss"
+      ],
+      "success": "Hole all 6 in a row",
+      "difficulty": 2,
+      "reps": "Until success or 10 min",
+      "why": "Short putts are must-makes, and the restart rule adds pressure. Putting from different angles covers every break.",
+      "keyFeels": [
+        "Pick a spot and hit through it",
+        "Head still until the ball's gone",
+        "Firm enough to hold the line"
+      ],
+      "commonMistakes": [
+        "Decelerating",
+        "Peeking early",
+        "Babying it and letting it fall off"
+      ],
+      "easier": "Use 3 ft and 4 balls",
+      "harder": "Use 6 ft and 8 balls on a slope",
+      "demoSearch": "around the world putting drill",
+      "confirmation": [
+        "Ball enters at the center or high side of the cup",
+        "Head stays still until the ball drops",
+        "Same firm pace from every angle",
+        "Six made in a row"
+      ],
+      "animation": {
+        "scene": "puttLag",
+        "caption": "Overhead view: 6 balls in a circle 4 ft from the hole. Correct: each ball rolls in firmly, then the next ball lights up. Incorrect: a weak putt falls off the low side and the counter resets to zero.",
+        "params": {
+          "variant": "circle",
+          "view": "overhead"
+        }
+      }
+    },
+    {
+      "name": "6-Foot Make Test",
+      "category": "putting",
+      "target": "puttsPerGIR",
+      "setup": [
+        "Pick a 6 ft putt with a slight break",
+        "Do the full routine on every putt"
+      ],
+      "success": "7/10 holed",
+      "difficulty": 2,
+      "reps": "10 putts x 2",
+      "why": "6 ft is where good putters separate themselves. Making more of these turns GIR into birdies and par saves into pars.",
+      "keyFeels": [
+        "Read once, commit",
+        "Smooth acceleration",
+        "Listen for it to drop"
+      ],
+      "commonMistakes": [
+        "Over-reading the break",
+        "Lagging it short",
+        "Changing the read mid-stroke"
+      ],
+      "easier": "Use a straight 5 ft putt",
+      "harder": "Hole 7/10 on a big-breaking 8 ft putt",
+      "demoSearch": "6 foot putting drill",
+      "confirmation": [
+        "Ball starts on the chosen line",
+        "Ball would roll 12-18 in past the hole if it missed",
+        "Same routine every putt",
+        "7 of 10 holed"
+      ],
+      "animation": {
+        "scene": "puttLag",
+        "caption": "Overhead view: 6 ft breaking putt with an aim line from the ball to the high-side spot. Correct: ball follows the curve into the cup. Incorrect: ball is under-read and falls low, or hit too hard and lips out.",
+        "params": {
+          "variant": "breaker",
+          "view": "overhead"
+        }
+      }
+    },
+    {
+      "name": "Putting Gate Stroke",
+      "category": "putting",
+      "target": "puttsPerGIR",
+      "setup": [
+        "Make a gate with two tees just wider than the putter head",
+        "Stroke 3 ft putts through the gate without touching the tees"
+      ],
+      "success": "9/10 holed clean",
+      "difficulty": 1,
+      "reps": "20 putts (good at home)",
+      "why": "It trains a square face and centered contact, which set the starting line. It's the best indoor putting drill.",
+      "keyFeels": [
+        "Shoulders rock, hands passive",
+        "Putter head straight back and through",
+        "Strike the center of the face"
+      ],
+      "commonMistakes": [
+        "Wristy stroke",
+        "Gate too wide to give feedback",
+        "Rushing reps"
+      ],
+      "easier": "Make the gate 1 in wider",
+      "harder": "Shrink the gate to a quarter inch of clearance",
+      "demoSearch": "putting gate drill tees",
+      "confirmation": [
+        "Putter passes through the gate without touching the tees",
+        "Ball rolls end over end with no skid or wobble",
+        "Strike is centered on the putter face",
+        "9 of 10 holed from 3 ft"
+      ],
+      "animation": {
+        "scene": "startLine",
+        "caption": "Overhead view: putter head between two tees, ball in front, hole 3 ft ahead. Correct: putter moves straight back and through the gate with the face square, and the ball rolls in. Incorrect: face twists open, the putter clips the tee, and the ball misses right.",
+        "params": {
+          "variant": "puttGate",
+          "view": "overhead"
+        }
+      }
+    },
+    {
+      "name": "Headcover Outside Ball",
+      "category": "swing change",
+      "target": "fault:over-the-top / slice",
+      "setup": [
+        "Put a headcover just outside and slightly behind the ball",
+        "Swing from the inside so you miss the headcover"
+      ],
+      "success": "8/10 swings miss the headcover with a straight or slight draw ball flight",
+      "difficulty": 2,
+      "reps": "10 balls x 3",
+      "why": "Over-the-top swings throw the club out and across the ball, causing slices and pulls. The headcover makes the outside path impossible without hitting it, so the club drops inside.",
+      "keyFeels": [
+        "Trail elbow drops toward the hip",
+        "Swing out toward right field (righties)",
+        "Back turned to the target a beat longer"
+      ],
+      "commonMistakes": [
+        "Starting down with the shoulders",
+        "Getting the headcover too close too soon",
+        "Flipping the hands to save the shot"
+      ],
+      "easier": "Use slow half swings, headcover farther away",
+      "harder": "Move the headcover closer and use the driver",
+      "demoSearch": "headcover drill over the top slice fix",
+      "confirmation": [
+        "Headcover untouched",
+        "Divot points at or slightly right of target (for righties)",
+        "Ball starts slightly right with little or no slice",
+        "Trail elbow visibly in front of the hip in the downswing on video"
+      ],
+      "animation": {
+        "scene": "swingPath",
+        "caption": "Down-the-line view: ball with a headcover just outside and behind it; the club path is a colored line. Correct: club drops inside in the downswing, travels from inside to out, and misses the headcover. Incorrect: shoulders spin first, the club comes over the top, hits the headcover, and the ball slices.",
+        "params": {
+          "variant": "headcover",
+          "view": "downTheLine"
+        }
+      }
+    },
+    {
+      "name": "Pump Drill (Lag)",
+      "category": "swing change",
+      "target": "fault:casting / early release",
+      "setup": [
+        "Go to the top, pump down to hip height keeping the wrist hinge, back up, then swing through",
+        "Use half speed with a wedge or 7-iron"
+      ],
+      "success": "8/10 solid strikes with forward shaft lean",
+      "difficulty": 2,
+      "reps": "15 balls",
+      "why": "Casting dumps the wrist angle early, losing speed and adding loft. Pumping teaches the arms to drop while the wrists stay hinged.",
+      "keyFeels": [
+        "Wrists stay cocked to hip height",
+        "Handle leads the clubhead",
+        "Release happens late, past the ball"
+      ],
+      "commonMistakes": [
+        "Pulling the handle without turning the body",
+        "Overdoing it and leaving the face open",
+        "Swinging too fast too soon"
+      ],
+      "easier": "Use a 9-iron at waist-high swings",
+      "harder": "Use full speed with a driver, one pump",
+      "demoSearch": "pump drill golf lag casting",
+      "confirmation": [
+        "Wrist angle held until hands reach hip height",
+        "Shaft leans toward the target at impact",
+        "Ball-first contact with a lower, more piercing flight",
+        "Clubhead speed equal or higher at the same effort"
+      ],
+      "animation": {
+        "scene": "swingPath",
+        "caption": "Face-on view: golfer at the top, then hands drop to hip height with the club shaft still at about 90 degrees to the lead arm, pump back up, then full swing to impact with the shaft leaning forward. Incorrect (casting): shaft angle opens early from the top and the clubhead passes the hands before impact.",
+        "params": {
+          "variant": "lag",
+          "view": "faceOn"
+        }
+      }
+    },
+    {
+      "name": "Chair Behind Hips",
+      "category": "swing change",
+      "target": "fault:early extension",
+      "setup": [
+        "Put a chair or alignment stick touching your trail glute at address",
+        "Keep the lead glute touching it through impact"
+      ],
+      "success": "8/10 swings keep contact through impact (check on video)",
+      "difficulty": 2,
+      "reps": "10 slow swings, then 10 balls",
+      "why": "Early extension, where the hips thrust toward the ball, makes you stand up and causes blocks and hooks. Keeping your seat back holds your posture through impact.",
+      "keyFeels": [
+        "Glutes stay back",
+        "Chest stays down through impact",
+        "Hips turn, not slide forward"
+      ],
+      "commonMistakes": [
+        "Losing contact with the lead glute at impact",
+        "Sitting too far back at address",
+        "Swaying instead of turning"
+      ],
+      "easier": "Use slow-motion swings with no ball",
+      "harder": "Hit full 7-irons and check on video",
+      "demoSearch": "early extension drill chair behind hips",
+      "confirmation": [
+        "Lead glute stays in contact with the chair through impact",
+        "Spine angle at impact matches address on video",
+        "Belt buckle doesn't move toward the ball",
+        "Fewer blocks, hooks, and thin shots"
+      ],
+      "animation": {
+        "scene": "alignment",
+        "caption": "Down-the-line view: golfer with a chair behind the hips. Correct: hips rotate while the glutes stay against the chair through impact and the torso stays tilted. Incorrect: hips push toward the ball, the glutes leave the chair, and the torso stands up before impact.",
+        "params": {
+          "variant": "posture",
+          "view": "downTheLine"
+        }
+      }
+    },
+    {
+      "name": "Towel Under Arms",
+      "category": "swing change",
+      "target": "fault:chicken wing",
+      "setup": [
+        "Tuck a towel under both armpits",
+        "Hit half-swing shots without dropping the towel until after the follow-through"
+      ],
+      "success": "8/10 shots without the towel dropping",
+      "difficulty": 1,
+      "reps": "15 balls",
+      "why": "A chicken wing (lead elbow bending through impact) comes from arms disconnecting from body rotation. The towel keeps arms and chest moving together.",
+      "keyFeels": [
+        "Arms stay connected to the chest",
+        "Body rotation drives the club",
+        "Lead arm extended past impact"
+      ],
+      "commonMistakes": [
+        "Pinning the arms too tight",
+        "Stopping the body turn",
+        "Using only the arms"
+      ],
+      "easier": "Use waist-high swings with a wedge",
+      "harder": "Do three-quarter swings with a 7-iron",
+      "demoSearch": "towel under arms drill chicken wing",
+      "confirmation": [
+        "Towel stays under both arms until after impact",
+        "Lead arm is straight past impact",
+        "Chest faces the target at the finish",
+        "More consistent strikes on half swings"
+      ],
+      "animation": {
+        "scene": "swingPath",
+        "caption": "Face-on view: golfer with a towel under both armpits making a half swing. Correct: arms and chest rotate together, the towel stays put, and the lead arm extends through. Incorrect: the body stops turning, the lead elbow bends outward (chicken wing), and the towel falls.",
+        "params": {
+          "variant": "connection",
+          "view": "faceOn"
+        }
+      }
+    },
+    {
+      "name": "Metronome Tempo 3:1",
+      "category": "swing change",
+      "target": "fault:poor tempo",
+      "setup": [
+        "Set a metronome app to a 3:1 rhythm (e.g. Tour Tempo 24/8)",
+        "Start the takeaway on beat 1, be at the top on beat 3, hit impact on beat 4"
+      ],
+      "success": "8/10 swings in sync (verify with the video tempo ratio 2.7–3.3)",
+      "difficulty": 2,
+      "reps": "20 swings",
+      "why": "Good players share roughly a 3:1 backswing-to-downswing timing. A rhythm sets the sequence so the transition doesn't get rushed.",
+      "keyFeels": [
+        "Smooth, unhurried takeaway",
+        "Small pause at the top",
+        "Speed builds into impact"
+      ],
+      "commonMistakes": [
+        "Slowing the downswing to match the beat",
+        "Quick, jerky takeaway",
+        "Changing tempo with each club"
+      ],
+      "easier": "Use half swings with a slower beat setting",
+      "harder": "Use a faster tempo setting and the driver",
+      "demoSearch": "tour tempo 3 to 1 golf drill",
+      "confirmation": [
+        "Top of swing lands on the 3rd beat and impact on the 4th",
+        "Video tempo ratio measures 2.7-3.3",
+        "Transition looks smooth, not snatched",
+        "Contact holds steady or improves"
+      ],
+      "animation": {
+        "scene": "tempo",
+        "caption": "Face-on view with a timeline bar and three beat markers. Correct: club reaches the top on beat 3, then impact on beat 4, with a 3:1 ratio shown. Incorrect: rushed takeaway, then an early, quick transition; the ratio shows about 2:1 and the ball flight is erratic.",
+        "params": {
+          "variant": "beats",
+          "view": "faceOn"
+        }
+      }
+    }
+  ]
+}

@@ -41,6 +41,26 @@ struct StatsDashboardView: View {
                             .pickerStyle(.segmented)
 
                             let stats = StatsEngine.aggregate(rounds: filteredRounds)
+                            NavigationLink {
+                                GapAnalysisView()
+                            } label: {
+                                HStack {
+                                    VStack(alignment: .leading, spacing: 4) {
+                                        Text("Where am I losing strokes")
+                                            .font(.headline)
+                                        Text("Compare recent rounds with typical numbers for your target band.")
+                                            .font(.caption)
+                                            .foregroundStyle(.secondary)
+                                    }
+                                    Spacer()
+                                    Image(systemName: "chevron.right")
+                                        .foregroundStyle(.secondary)
+                                }
+                                .padding(12)
+                                .background(GolfTheme.cardBackground, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                            }
+                            .buttonStyle(.plain)
+                            .accessibilityIdentifier("stats.gaps")
                             statsGrid(stats)
                             trendCharts
                         }
