@@ -37,6 +37,8 @@ final class GolfCoachUITests: XCTestCase {
         XCTAssertTrue(app.navigationBars["Drills"].waitForExistence(timeout: 5))
         app.staticTexts["Gate Start-Line Drill"].tap()
         XCTAssertTrue(app.buttons["drill.start"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.buttons["drill.animation.play"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.sliders["drill.animation.scrubber"].exists)
         app.buttons["drill.start"].tap()
         XCTAssertTrue(app.buttons["drill.log.save"].waitForExistence(timeout: 5))
         app.buttons["drill.log.save"].tap()

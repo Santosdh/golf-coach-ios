@@ -223,7 +223,7 @@ Simplifications:
 - **M1** — round logging, stats dashboard, unofficial handicap.
 - **M2 (this release)** — typical benchmarks, “where am I losing strokes”, practice log, and drill library.
 - **M3** — launch monitor CSV import into the shared Shot record.
-- **M4** — swing video pose metrics and a ball-flight tracer (Apple Vision). Fault drills in the library are ready to pair with detected faults.
+- **M4** — swing video pose metrics and a ball-flight tracer (Apple Vision). Fault drills in the library are ready to pair with detected faults. 3D golfer model (rigged, motion-captured swings, rotatable camera, slow-mo) for drill visuals and swing comparison.
 - **M5** — Apple Watch swing detection.
 - **M6** — strokes gained, goals, and third-party imports.
 

@@ -45,6 +45,17 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
+               BlueprintIdentifier = "597EC54CAE70A5E86959261E"
+               BuildableName = "GolfCoachTests.xctest"
+               BlueprintName = "GolfCoachTests"
+               ReferencedContainer = "container:GolfCoach.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
                BlueprintIdentifier = "94C5F0928274056F78EAA963"
                BuildableName = "GolfCoachUITests.xctest"
                BlueprintName = "GolfCoachUITests"
